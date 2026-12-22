@@ -1,0 +1,10 @@
+{
+  "name": "dinistreniad/rattle_filter",
+  "description": "Experimental Drupal text filter backed by a small program written for the Rattle language.",
+  "type": "drupal-module",
+  "license": "GPL-2.0-or-later",
+  "require": {
+    "php": ">=8.3",
+    "drupal/core": "^11.3 || ^12"
+  }
+}

@@ -1,0 +1,9 @@
+name: 'Rattle Filter'
+type: module
+description: 'Experimental: filters untrusted HTML with a small program written for the Rattle language. Not proved yet, and not for live sites.'
+package: Filters
+lifecycle: experimental
+lifecycle_link: 'https://github.com/Dinistreniad/drupal-rattle'
+core_version_requirement: ^11.3 || ^12
+dependencies:
+  - drupal:filter

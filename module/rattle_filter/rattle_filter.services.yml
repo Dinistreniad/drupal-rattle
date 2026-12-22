@@ -1,0 +1,7 @@
+services:
+  logger.channel.rattle_filter:
+    parent: logger.channel_base
+    arguments: ['rattle_filter']
+
+  Drupal\rattle_filter\RattleRunner:
+    arguments: ['@settings', '@logger.channel.rattle_filter']

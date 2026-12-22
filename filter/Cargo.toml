@@ -1,0 +1,9 @@
+[package]
+name = "rattle_filter"
+version = "0.1.0"
+edition = "2024"
+license = "GPL-2.0-or-later"
+publish = false
+
+# No dependencies, on purpose: everything here has to compile with Rattle too.
+[dependencies]
